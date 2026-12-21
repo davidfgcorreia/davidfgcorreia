@@ -177,7 +177,7 @@ const slides = (names, hold = 3.5) => (w, h) => {
 };
 
 // Video frames flipped in order. Each shot has its own pace, and its last frame holds.
-// The network sits underneath as the still for reduced motion.
+// The poster sits underneath as the still for reduced motion.
 const film = (shots, poster) => (w, h) => {
   const frames = shots.flatMap(({ prefix, each, hold }) => {
     const names = fs.readdirSync(MEDIA).filter((n) => n.startsWith(prefix)).sort();
@@ -224,10 +224,10 @@ function dag(w, h) {
 const TILES = [
   { id: 'amber', big: true, name: 'Amber', stat: '20/20', desc: 'AI movie picks on self-hosted Kubernetes', url: `${USER}/amber-movie-hub`, art: slides(['amber-1', 'amber-2', 'amber-3']) },
   { id: 'vantage', big: true, name: 'Vantage', stat: '~3312 Elo', desc: 'Chess engine with its own neural network', url: `${USER}/vantage-chess-engine`, art: film([
-    { prefix: 'vantage-a', each: 0.1, hold: 1 },
-    { prefix: 'vantage-b', each: 0.25, hold: 0.5 },
-    { prefix: 'vantage-c', each: 0.2, hold: 0.6 },
-  ], 'vantage-b11.webp') },
+    { prefix: 'vantage-a', each: 1, hold: 1 },
+    { prefix: 'vantage-m', each: 0.4, hold: 0.8 },
+    { prefix: 'vantage-z', each: 3, hold: 3 },
+  ], 'vantage-z-00.webp') },
   { id: 'quantumtrace', name: 'QuantumTrace', stat: 'Security', desc: 'Finds crypto that quantum will break', url: `${USER}/Bedrock_QTrace`, art: slides(['qtrace-1', 'qtrace-2']) },
   { id: 'depchain', name: 'DepChain', stat: 'BFT', desc: 'Consensus that survives bad nodes', url: `${USER}/DepChain`, art: consensus },
   { id: 'airflow', name: 'Apache Airflow', stat: '3 PRs', desc: 'Merged open-source UI work', url: 'https://github.com/apache/airflow/pulls?q=is%3Apr+author%3Adavidfgcorreia+is%3Amerged', art: dag },
