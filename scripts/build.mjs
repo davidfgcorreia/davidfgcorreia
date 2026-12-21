@@ -223,7 +223,7 @@ function dag(w, h) {
 // ---------- Tiles ----------
 const TILES = [
   { id: 'amber', big: true, name: 'Amber', stat: '20/20', desc: 'AI movie picks on self-hosted Kubernetes', url: `${USER}/amber-movie-hub`, art: slides(['amber-1', 'amber-2', 'amber-3']) },
-  { id: 'vantage', big: true, name: 'Vantage', stat: '~3312 Elo', desc: 'Chess engine with its own neural network', url: `${USER}/vantage-chess-engine`, art: film([
+  { id: 'vantage-draw', big: true, name: 'Vantage', stat: '~3312 Elo', desc: 'Chess engine with its own neural network', url: `${USER}/vantage-chess-engine`, art: film([
     { prefix: 'vantage-a', each: 1, hold: 1 },
     { prefix: 'vantage-m', each: 0.4, hold: 0.8 },
     { prefix: 'vantage-z', each: 3, hold: 3 },
